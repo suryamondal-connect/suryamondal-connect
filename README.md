@@ -1,6 +1,6 @@
 # Hi there, I'm Surya 👋
 
-## 1st Year Engineering Student | Learning DSA & Web Development
+### 1st Year Engineering Student | Learning DSA & Web Development
 
 Welcome to my GitHub. I'm a 1st year Engineering student, building my fundamentals step by step.
 
