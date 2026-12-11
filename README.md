@@ -15,7 +15,7 @@ Welcome to my GitHub. I'm a 1st year Engineering student, building my fundamenta
 
 **📂 My Work:**
 - **my-first-project** - My first GitHub project
-- **my-certificates** - Verified certificates (Coming Soon)
+- **my-certificates** - My Verified certificates
 
 **🎯 My Goal:**
 To solve 100+ DSA problems and build real projects with JavaScript.
