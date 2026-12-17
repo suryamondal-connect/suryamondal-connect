@@ -10,7 +10,7 @@ Welcome to my GitHub. I'm a 1st year Engineering student, building my fundamenta
 - Git & GitHub
 
 **🔭 Currently Learning:**
-- DSA in C++ (Solved 27+ problems on LeetCode)
+- DSA in C++ (Solved 28+ problems on LeetCode)
 - JavaScript
 
 **📂 My Work:**
